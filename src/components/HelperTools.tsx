@@ -1,4 +1,5 @@
 "use client";
+import { NumField } from "./NumField";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { getSharedScript, setSharedScript } from "@/lib/sharedScript";
@@ -21,7 +22,7 @@ function SpeedPicker({ wpm, setWpm }: { wpm: number; setWpm: (n: number) => void
         <button key={s.id} className={`btn !min-h-[40px] !py-1 text-sm ${wpm === s.wpm ? "btn-active" : ""}`} onClick={() => setWpm(s.wpm)} aria-pressed={wpm === s.wpm}>{s.label} · {s.wpm}</button>
       ))}
       <label className="flex items-center gap-2 text-sm">Custom WPM
-        <input type="number" className="field !w-24" min={40} max={400} value={wpm} onChange={(e) => setWpm(Math.min(400, Math.max(40, Number(e.target.value) || 150)))} />
+        <NumField min={40} max={400} fallback={150} value={wpm} onCommit={setWpm} />
       </label>
     </div>
   );
@@ -251,13 +252,16 @@ export function SpeechPaceTest() {
           <button className="btn btn-primary" onClick={stop}>I finished</button>
         )}
       </div>
-      {state === "done" && elapsed > 1 && (
+      {state === "done" && (wpm > 400 || wpm < 40) && (
+        <p role="status" className="card text-sm">That time does not look right ({wpm > 400 ? "too fast to be reading the whole passage" : "very slow"}). Read the full passage aloud at your normal speed, then tap “I finished”. Try again.</p>
+      )}
+      {state === "done" && elapsed > 1 && wpm <= 400 && wpm >= 40 && (
         <div className="grid gap-3 sm:grid-cols-2" aria-live="polite">
           <Big label="Your pace" value={`${wpm} WPM`} sub={label} />
           <Big label="Your 60s script length" value={`${wpm} words`} sub={`about ${Math.round(wpm * 0.5)} words for 30s`} />
         </div>
       )}
-      {state === "done" && <CtaToHero text="Use my pace in the script timer" />}
+      {state === "done" && wpm <= 400 && wpm >= 40 && <CtaToHero text="Use my pace in the script timer" />}
     </div>
   );
 }

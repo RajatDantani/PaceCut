@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { NumField } from "./NumField";
 import { getSharedScript, setSharedScript } from "@/lib/sharedScript";
 import {
   DEFAULT_PAUSES, NO_PAUSES, PLATFORM_PRESETS, SAMPLE_SCRIPT, SPEED_PRESETS,
@@ -138,8 +139,7 @@ export function PaceCutTool({ initialSeconds = 60, initialPresetId = "tiktok" }:
             ))}
             <label className="flex items-center gap-2 text-sm">
               Custom (sec)
-              <input type="number" min={1} max={7200} className="field !w-24" value={limit}
-                onChange={(e) => { setPresetId(null); setLimit(Math.max(1, Number(e.target.value) || 1)); }} />
+              <NumField min={1} max={7200} fallback={60} value={limit} onCommit={(n) => { setPresetId(null); setLimit(n); }} />
             </label>
           </div>
         </div>
@@ -153,7 +153,7 @@ export function PaceCutTool({ initialSeconds = 60, initialPresetId = "tiktok" }:
             ))}
             <label className="flex items-center gap-2 text-sm">
               Custom WPM
-              <input type="number" min={40} max={400} className="field !w-24" value={wpm} onChange={(e) => setWpm(Math.min(400, Math.max(40, Number(e.target.value) || 150)))} />
+              <NumField min={40} max={400} fallback={150} value={wpm} onCommit={setWpm} />
             </label>
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-4 text-sm">
@@ -293,3 +293,4 @@ function Stat({ label, value }: { label: string; value: string }) {
     </div>
   );
 }
+

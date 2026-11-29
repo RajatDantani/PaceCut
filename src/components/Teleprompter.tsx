@@ -27,6 +27,7 @@ export function Teleprompter({ text, wpm: initialWpm, onClose }: { text: string;
   const [recording, setRecording] = useState(false);
   const [recError, setRecError] = useState("");
   const [showUpsell, setShowUpsell] = useState(false);
+  const [compact, setCompact] = useState(() => typeof window !== "undefined" && window.innerWidth < 640);
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const posRef = useRef(0);
@@ -151,6 +152,8 @@ export function Teleprompter({ text, wpm: initialWpm, onClose }: { text: string;
         <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-2">
           <button className="btn btn-primary" onClick={() => setPlaying((p) => !p)}>{playing ? "Pause" : "Play"}</button>
           <button className="btn !bg-neutral-800 !text-white" onClick={restart}>Restart</button>
+          <button className="btn !bg-neutral-800 !text-white" onClick={() => setCompact((c) => !c)} aria-expanded={!compact}>{compact ? "Controls ▾" : "Hide ▴"}</button>
+          {!compact && <>
           <label className="flex items-center gap-2">Speed
             <input type="range" min={40} max={300} value={wpm} onChange={(e) => setWpm(+e.target.value)} aria-label="Speed in words per minute" />
             <span className="w-16 tabular-nums">{wpm} WPM</span>
@@ -176,11 +179,12 @@ export function Teleprompter({ text, wpm: initialWpm, onClose }: { text: string;
           <button className="btn !bg-neutral-800 !text-white" onClick={toggleRecording}>
             {recording ? "Stop & save" : "Record"}{locked && <ProBadge />}
           </button>
+          </>}
           <button className="btn !bg-neutral-800 !text-white ml-auto" onClick={onClose}>Close (Esc)</button>
         </div>
-        <p className="mx-auto mt-2 max-w-5xl text-xs text-neutral-400">
+        {!compact && <p className="mx-auto mt-2 max-w-5xl text-xs text-neutral-400">
           Space: play/pause · ↑/↓: speed · +/−: size · R: restart · Esc: close. Recordings never leave your device.
-        </p>
+        </p>}
         {recError && <p role="alert" className="mx-auto mt-1 max-w-5xl text-xs text-red-400">{recError}</p>}
         {showUpsell && (
           <div role="status" className="mx-auto mt-2 max-w-5xl rounded-lg border border-amber-400/50 bg-amber-400/10 p-3 text-xs text-amber-200">
