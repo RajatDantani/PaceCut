@@ -1,4 +1,4 @@
-# PaceCut
+# ContentGauge
 
 Free, privacy-first script timer and teleprompter. No AI, no backend, no accounts.
 **Your script never leaves your device.**
@@ -19,7 +19,7 @@ npm run build && npm start
 
 ## Structure
 - `src/lib/engine.ts`: core engine (word count, timing, pauses, cut-off, sections, trimming). Tested in `engine.test.ts`.
-- `src/components/PaceCutTool.tsx`: hero tool. `Teleprompter.tsx`: full-screen teleprompter.
+- `src/components/ContentGaugeTool.tsx`: hero tool. `Teleprompter.tsx`: full-screen teleprompter.
 - `src/lib/premium.ts`: `isPremium` flag (off). Gates recording, mirror mode, fonts and colors.
 - `src/components/AdSlot.tsx`: empty AdSense and affiliate slots. `Analytics.tsx`: placeholder.
 - `src/lib/landing.ts`: content for platform landing pages.

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const FAQ = [
   { q: "What is a good speaking pace?", a: "Around 140 to 160 WPM is comfortable for most audiences. Presentations often land at 120 to 150." },
   { q: "Does it record my voice?", a: "No. It is a plain stopwatch. No microphone access is requested." },
-  { q: "How do I use my result?", a: "Enter it as a custom WPM in the PaceCut script timer for more accurate estimates." },
+  { q: "How do I use my result?", a: "Enter it as a custom WPM in the ContentGauge script timer for more accurate estimates." },
 ];
 export default function Page() {
   return (
@@ -21,7 +21,7 @@ export default function Page() {
       <AdSlot id="pace-test" />
       <section className="prose-pc">
         <h2>Why measure your own pace?</h2>
-        <p>Averages are only a guide. Some people naturally speak at 130 WPM, others at 190. Knowing yours makes every time estimate in <Link href="/">PaceCut</Link> more accurate.</p>
+        <p>Averages are only a guide. Some people naturally speak at 130 WPM, others at 190. Knowing yours makes every time estimate in <Link href="/">ContentGauge</Link> more accurate.</p>
       </section>
       <Faq items={FAQ} />
       <RelatedTools exclude="/speech-pace-test" />

@@ -1,4 +1,4 @@
-// PaceCut core engine: pure functions, no I/O, no network. Runs in the browser.
+// ContentGauge core engine: pure functions, no I/O, no network. Runs in the browser.
 
 export type PauseConfig = {
   enabled: boolean;
@@ -408,4 +408,4 @@ So basically, most creators write a script, hit record, and just hope it fits. I
 Here is the fix. Paste your script, pick your platform, and see the exact word where your time runs out. Really simple, and actually very fast.
 
 # CTA
-Try PaceCut free. Your script never leaves your device.`;
+Try ContentGauge free. Your script never leaves your device.`;

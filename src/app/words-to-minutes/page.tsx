@@ -22,7 +22,7 @@ export default function Page() {
       <section className="prose-pc">
         <h2>How the calculation works</h2>
         <p>Speaking time in minutes equals words divided by words per minute. At 150 WPM, 500 words take about 3 minutes 20 seconds. Audiobook narrators average around 150 to 160 WPM, while auctioneers and fast talkers can exceed 250.</p>
-        <p>Have the full text? Paste it into the <Link href="/">PaceCut script timer</Link> to see the exact cut-off point for your time limit, or use the <Link href="/speech-time-calculator">speech time calculator</Link> to include natural pauses.</p>
+        <p>Have the full text? Paste it into the <Link href="/">ContentGauge script timer</Link> to see the exact cut-off point for your time limit, or use the <Link href="/speech-time-calculator">speech time calculator</Link> to include natural pauses.</p>
       </section>
       <Faq items={FAQ} />
       <RelatedTools exclude="/words-to-minutes" />

@@ -1,7 +1,7 @@
 export const SITE = {
-  name: "PaceCut",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://pacecut.vercel.app",
-  tagline: "Free script timer and teleprompter. Your script never leaves your device.",
+  name: "ContentGauge",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://contentgauge.com",
+  tagline: "Gauge your content. Get it just right.",
 };
 
 export const NAV = [

@@ -21,7 +21,7 @@ export default function Page() {
       <AdSlot id="caption-counter" />
       <section className="prose-pc">
         <h2>Write captions that fit</h2>
-        <p>Put the most important words first, because feeds truncate long captions. Pair your caption with a tight script: check spoken time in the <Link href="/">PaceCut script timer</Link>.</p>
+        <p>Put the most important words first, because feeds truncate long captions. Pair your caption with a tight script: check spoken time in the <Link href="/">ContentGauge script timer</Link>.</p>
       </section>
       <Faq items={FAQ} />
       <RelatedTools exclude="/caption-counter" />

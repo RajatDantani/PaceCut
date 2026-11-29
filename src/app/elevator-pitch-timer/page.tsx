@@ -26,7 +26,7 @@ export default function Page() {
           <li>Body: what you do and why it works (about 35 seconds)</li>
           <li>CTA: the one thing you want next (about 10 seconds)</li>
         </ul>
-        <p>Tag these sections in the full <Link href="/">PaceCut tool</Link> to see your time split, then rehearse with the free teleprompter.</p>
+        <p>Tag these sections in the full <Link href="/">ContentGauge tool</Link> to see your time split, then rehearse with the free teleprompter.</p>
       </section>
       <Faq items={FAQ} />
       <RelatedTools exclude="/elevator-pitch-timer" />

@@ -28,7 +28,7 @@ function SpeedPicker({ wpm, setWpm }: { wpm: number; setWpm: (n: number) => void
   );
 }
 
-export function CtaToHero({ text = "Paste a full script into PaceCut" }: { text?: string }) {
+export function CtaToHero({ text = "Paste a full script into ContentGauge" }: { text?: string }) {
   return <Link href="/" className="btn btn-primary mt-4">{text} →</Link>;
 }
 

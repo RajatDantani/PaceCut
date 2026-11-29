@@ -21,7 +21,7 @@ export default function Page() {
       <AdSlot id="speech-time" />
       <section className="prose-pc">
         <h2>Plan a speech that fits its slot</h2>
-        <p>Weddings, toasts, class presentations and conference talks all come with a time limit. Estimate your total, then trim or expand. If you are over, the <Link href="/">PaceCut script timer</Link> shows exactly which word you would be cut off on and suggests filler words to remove.</p>
+        <p>Weddings, toasts, class presentations and conference talks all come with a time limit. Estimate your total, then trim or expand. If you are over, the <Link href="/">ContentGauge script timer</Link> shows exactly which word you would be cut off on and suggests filler words to remove.</p>
         <p>Not sure of your speed? Take the <Link href="/speech-pace-test">speech pace test</Link> and use your real words per minute.</p>
       </section>
       <Faq items={FAQ} />

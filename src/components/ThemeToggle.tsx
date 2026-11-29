@@ -1,7 +1,7 @@
 "use client";
 import { useSyncExternalStore } from "react";
 
-// Only the light/dark choice is saved (localStorage key "pacecut-theme"). Never script content.
+// Only the light/dark choice is saved (localStorage key "contentgauge-theme"). Never script content.
 function subscribe(cb: () => void) {
   const mo = new MutationObserver(cb);
   mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
@@ -15,7 +15,7 @@ export function ThemeToggle() {
 
   function set(next: "light" | "dark") {
     document.documentElement.setAttribute("data-theme", next);
-    try { localStorage.setItem("pacecut-theme", next); } catch {}
+    try { localStorage.setItem("contentgauge-theme", next); } catch {}
   }
 
   const btn = (mode: "light" | "dark", label: string, icon: React.ReactNode) => (

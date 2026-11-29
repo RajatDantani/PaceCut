@@ -18,7 +18,7 @@ export const TIKTOK: LandingContent = {
   bullets: { h: "TikTok scripting checklist", items: [
     "Open with the payoff or a pattern-breaking question in the first line.",
     "Keep sentences short so captions stay readable.",
-    "Cut filler words like basically and literally. PaceCut shows the seconds saved.",
+    "Cut filler words like basically and literally. ContentGauge shows the seconds saved.",
     "End with one clear action: follow, comment or visit the link.",
   ]},
   faq: [
@@ -53,7 +53,7 @@ export const SHORTS: LandingContent = {
   faq: [
     { q: "How many words is a 60 second YouTube Short?", a: "Roughly 150 words at 150 WPM. Use the speed buttons for slower or faster delivery." },
     { q: "Can Shorts be longer than 60 seconds?", a: "YouTube has expanded the maximum Shorts length beyond 60 seconds, but check YouTube's current help page for the exact limit." },
-    { q: "Should I read from a teleprompter?", a: "It helps keep eye contact and pace. PaceCut has a free teleprompter you can open from the tool above." },
+    { q: "Should I read from a teleprompter?", a: "It helps keep eye contact and pace. ContentGauge has a free teleprompter you can open from the tool above." },
   ],
 };
 
@@ -69,7 +69,7 @@ export const REELS: LandingContent = {
       "Reels also rely on on-screen text and captions, so your spoken script and your caption should work together rather than repeat each other.",
     ]},
     { h: "Match script to visuals", body: [
-      "Break your script into beats of 5 to 8 seconds, one per shot or text overlay. Mark them as Hook, Body and CTA in PaceCut to see how your time is split. If the body takes 80 percent of your budget, shorten it.",
+      "Break your script into beats of 5 to 8 seconds, one per shot or text overlay. Mark them as Hook, Body and CTA in ContentGauge to see how your time is split. If the body takes 80 percent of your budget, shorten it.",
       "Use the caption counter to check your caption stays within Instagram's limit, and keep key words in the first line.",
     ]},
   ],
@@ -82,7 +82,7 @@ export const REELS: LandingContent = {
   faq: [
     { q: "How many words fit in a 30 second Reel?", a: "About 75 words at 150 WPM." },
     { q: "How long can an Instagram Reel be?", a: "Instagram has increased Reel limits over time. Check the app for the current maximum. The tool above defaults to 90 seconds." },
-    { q: "Is there a teleprompter for Reels?", a: "Yes. Open the free PaceCut teleprompter from the tool above and read while you film." },
+    { q: "Is there a teleprompter for Reels?", a: "Yes. Open the free ContentGauge teleprompter from the tool above and read while you film." },
   ],
 };
 

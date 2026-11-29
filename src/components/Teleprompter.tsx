@@ -113,7 +113,7 @@ export function Teleprompter({ text, wpm: initialWpm, onClose }: { text: string;
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = `pacecut-recording-${Date.now()}.webm`;
+        a.download = `contentgauge-recording-${Date.now()}.webm`;
         a.click();
         setTimeout(() => URL.revokeObjectURL(url), 5000);
         stopStream();
@@ -188,7 +188,7 @@ export function Teleprompter({ text, wpm: initialWpm, onClose }: { text: string;
         {recError && <p role="alert" className="mx-auto mt-1 max-w-5xl text-xs text-red-400">{recError}</p>}
         {showUpsell && (
           <div role="status" className="mx-auto mt-2 max-w-5xl rounded-lg border border-amber-400/50 bg-amber-400/10 p-3 text-xs text-amber-200">
-            <strong>PaceCut Pro</strong> (coming soon) adds in-browser webcam recording with teleprompter overlay, mirror mode and custom fonts and colors. Everything runs locally on your device.
+            <strong>ContentGauge Pro</strong> (coming soon) adds in-browser webcam recording with teleprompter overlay, mirror mode and custom fonts and colors. Everything runs locally on your device.
             <button className="ml-2 underline" onClick={() => setShowUpsell(false)}>Dismiss</button>
           </div>
         )}

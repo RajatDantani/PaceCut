@@ -1,4 +1,4 @@
-import { PaceCutTool } from "./PaceCutTool";
+import { ContentGaugeTool } from "./ContentGaugeTool";
 import { AdSlot, AffiliateSlot } from "./AdSlot";
 import { Faq, RelatedTools } from "./Shell";
 
@@ -19,7 +19,7 @@ export function Landing({ c }: { c: LandingContent }) {
       <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">{c.h1}</h1>
       <p className="mt-3 text-lg text-muted">{c.intro}</p>
       <p className="mt-2 inline-block rounded-full border border-border px-3 py-1 text-sm font-semibold">🔒 Your script never leaves your device.</p>
-      <div className="mt-6"><PaceCutTool initialPresetId={c.presetId} initialSeconds={c.seconds} /></div>
+      <div className="mt-6"><ContentGaugeTool initialPresetId={c.presetId} initialSeconds={c.seconds} /></div>
       <AdSlot id={`${c.path.slice(1)}-below-tool`} />
       <article className="prose-pc">
         {c.sections.map((s) => (

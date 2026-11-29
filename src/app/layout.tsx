@@ -6,17 +6,17 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: "PaceCut: Free Script Timer & Teleprompter", template: "%s | PaceCut" },
+  title: { default: "ContentGauge: Free Tools to Time, Count and Trim Your Content", template: "%s | ContentGauge" },
   description:
     "Paste your script and see exactly how long it takes to say. Free script timer with exact cut-off view, platform presets and a teleprompter. Your script never leaves your device.",
   openGraph: {
     type: "website",
-    siteName: "PaceCut",
-    title: "PaceCut: Free Script Timer & Teleprompter",
+    siteName: "ContentGauge",
+    title: "ContentGauge: Free Tools to Time, Count and Trim Your Content",
     description: "See the exact word where your time runs out. Private, free, no AI.",
     url: "/",
   },
-  twitter: { card: "summary_large_image", title: "PaceCut", description: "Free script timer and teleprompter. Private by design." },
+  twitter: { card: "summary_large_image", title: "ContentGauge", description: "Gauge your content. Get it just right. Free and private." },
   alternates: { canonical: "/" },
 };
 
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var t=localStorage.getItem("pacecut-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}`,
+            __html: `try{var t=localStorage.getItem("contentgauge-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}`,
           }}
         />
       </head>

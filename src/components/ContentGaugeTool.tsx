@@ -11,7 +11,7 @@ import { Teleprompter } from "./Teleprompter";
 
 type Props = { initialSeconds?: number; initialPresetId?: string; compact?: boolean };
 
-export function PaceCutTool({ initialSeconds = 60, initialPresetId = "tiktok" }: Props) {
+export function ContentGaugeTool({ initialSeconds = 60, initialPresetId = "tiktok" }: Props) {
   const [text, setText] = useState(() => getSharedScript());
   useEffect(() => { setSharedScript(text); }, [text]);
   const [history, setHistory] = useState<string[]>([]);
