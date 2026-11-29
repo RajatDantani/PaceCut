@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { NAV, PLATFORM_PAGES, SITE } from "@/lib/site";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -7,9 +8,8 @@ export function Header() {
     <header className="md:sticky md:top-0 z-30 border-b border-border bg-background/80 backdrop-blur">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3">
         <Link href="/" className="flex items-center gap-2 text-xl font-extrabold tracking-tight" aria-label="ContentGauge home">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent text-accent-fg" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M3.5 17a8.5 8.5 0 0 1 17 0" /><path d="M12 17l4-5.5" /><circle cx="12" cy="17" r="1.3" fill="currentColor" /></svg>
-          </span>
+          <Image src="/logo.png" alt="" width={34} height={34} className="h-[34px] w-[34px] dark:hidden" priority />
+          <Image src="/logo-dark.png" alt="" width={34} height={34} className="hidden h-[34px] w-[34px] dark:block" priority />
           <span>Content<span className="grad-text">Gauge</span></span>
         </Link>
         <nav aria-label="Main" className="order-3 flex w-full flex-wrap gap-x-4 gap-y-1 text-sm lg:order-2 lg:w-auto">
