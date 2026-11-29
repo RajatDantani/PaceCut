@@ -247,7 +247,7 @@ export function PaceCutTool({ initialSeconds = 60, initialPresetId = "tiktok" }:
                     <div className="text-sm text-muted">
                       {s.detail}
                       {s.secondsSaved > 0 && <> · saves ~{s.secondsSaved.toFixed(1)}s</>}
-                      <> · “…{spoken.slice(Math.max(0, s.start - 18), s.start)}<mark>{s.end - s.start > 60 ? spoken.slice(s.start, s.start + 60) + "…" : spoken.slice(s.start, s.end)}</mark>…”</>
+                      <> · “…{text.slice(Math.max(0, s.start - 18), s.start).replace(/\s+/g, " ")}<mark>{s.end - s.start > 60 ? text.slice(s.start, s.start + 60).replace(/\s+/g, " ") + "…" : text.slice(s.start, s.end).replace(/\s+/g, " ")}</mark>…”</>
                     </div>
                   </div>
                   {s.replacement !== null ? (
