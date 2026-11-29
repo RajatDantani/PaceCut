@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: "See the exact word where your time runs out. Private, free, no AI.",
     url: "/",
   },
-  twitter: { card: "summary", title: "PaceCut", description: "Free script timer and teleprompter. Private by design." },
+  twitter: { card: "summary_large_image", title: "PaceCut", description: "Free script timer and teleprompter. Private by design." },
   alternates: { canonical: "/" },
 };
 
