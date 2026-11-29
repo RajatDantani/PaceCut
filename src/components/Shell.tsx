@@ -37,6 +37,7 @@ export function Footer() {
           ))}
         </div>
         <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1">
+          <Link href="/guides" className="py-1 hover:text-foreground">Word count guides</Link>
           <Link href="/about" className="py-1 hover:text-foreground">About</Link>
           <Link href="/privacy" className="py-1 hover:text-foreground">Privacy</Link>
           <Link href="/terms" className="py-1 hover:text-foreground">Terms</Link>
