@@ -13,7 +13,8 @@ export default function Home() {
   return (
     <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-8">
       <div className="hero-glow">
-        <span className="chip pop">🔒 Your script never leaves your device</span>
+        <p className="pop text-sm font-semibold uppercase tracking-wide text-muted">ContentGauge · <span className="grad-text">Gauge your content. Get it just right.</span></p>
+        <span className="chip pop mt-3">🔒 Your script never leaves your device</span>
         <h1 className="pop mt-4 text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">
           See the <span className="grad-text">exact word</span> where your time runs out.
         </h1>

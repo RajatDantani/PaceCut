@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { NAV, PLATFORM_PAGES } from "@/lib/site";
+import { NAV, PLATFORM_PAGES, SITE } from "@/lib/site";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Header() {
@@ -29,8 +29,8 @@ export function Footer() {
   return (
     <footer className="mt-12 border-t border-border bg-card/50">
       <div className="mx-auto max-w-5xl px-4 py-8 text-sm text-muted">
-        <p className="font-semibold text-foreground">Your script never leaves your device.</p>
-        <p className="mt-1">ContentGauge runs entirely in your browser. No accounts, no uploads, no AI.</p>
+        <p className="font-semibold text-foreground">{SITE.tagline}</p>
+        <p className="mt-1">ContentGauge runs entirely in your browser. Your script never leaves your device. No accounts, no uploads, no AI.</p>
         <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1">
           {PLATFORM_PAGES.map((p) => (
             <Link key={p.href} href={p.href} className="py-1 hover:text-foreground">{p.label}</Link>
